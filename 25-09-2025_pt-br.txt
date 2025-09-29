@@ -1,0 +1,15 @@
+Entrevistas de código são apenas sobre resolver problemas rápido, certo? 🤔
+- O que é: entrevistas técnicas que avaliam raciocínio, capacidade de resolver problemas e comunicação ao escrever código.
+- Por que foi criada: para padronizar a avaliação de candidatos e facilitar comparações entre perfis.
+- Para que serve: testar lógica, clareza de pensamento, e habilidade de debugar sob pressão.
+- Para quem é: para desenvolvedores que querem demonstrar habilidades de codificação na prática.
+Mini-guia prático:
+- Conheça formatos comuns (LeetCode/HackerRank, whiteboard, pair programming) e a duração típica.
+- Foque em 2-3 áreas: estruturas de dados, algoritmos, e problemas de design simples.
+- Pratique a pensar em voz alta: explique hipóteses, raciocínio e passos.
+- Escreva código claro, com testes de borda e validação de resultados.
+- Realize simulados cronometrados para ganhar fluidez.
+- Prepare perguntas para o entrevistador para demonstrar interesse e alinhamento.
+Importância hoje: entrevistas de código são comuns na contratação de desenvolvedores; prática regular reduz ansiedade e aumenta a confiança.
+Qual foi sua maior dificuldade nas entrevistas de código? Compartilhe uma experiência. 💬
+#entrevistascode #codinginterviews #preparacao #programacao #devcareer #techhiring
